@@ -1,6 +1,8 @@
 # zio-jwt
 
-Pure Scala 3 JWT library built on [ZIO](https://zio.dev) — signing, verification, validation, JWK, JWKS rotation, OIDC discovery, and zio-http middleware in a single dependency.
+> This project is archived and no longer under maintenance or active development.
+
+Pure Scala 3 Experimental JWT library built on [ZIO](https://zio.dev) — signing, verification, validation, JWK, JWKS rotation, OIDC discovery, and zio-http middleware in a single dependency.
 
 ## Features
 
